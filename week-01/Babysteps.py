@@ -1,15 +1,11 @@
-""" Receive Input from User and use conditional statements to ensure right input and restrict certain age demographic""" 
+""" Receive Input from User and """ 
 
 name = input("What's your name? ")
 age = int(input("How old are you? "))
-if age < 18:
- print("You must be 18 or older to create an account")
-elif name == "":
- print ("Please, this field is required")
-else:
- print("You are good to go")
+print(f"Hi {name}. You're {age} years old")
 
- """Check if a user's name is not empty and the age is greater than or equal to 18"""
+
+"""Check if a user's name is not empty and the age is greater than or equal to 18"""
 
 name = "Precious"
 age = 12
