@@ -1,4 +1,4 @@
-""" Receive Input from User and """ 
+""" Receive Input from User """ 
 
 name = input("What's your name? ")
 age = int(input("How old are you? "))
